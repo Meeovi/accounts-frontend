@@ -21,20 +21,12 @@
 
                 <v-col cols="2">
                     <div class="d-flex align-center flex-column flex-sm-row fill-height rightTopNav">
-                        <v-col class="notificationsHeader">
-                            <LayoutNotifications />
-                        </v-col>
-
-                        <v-col class="ecosystemMenuIcon">
+                        <v-col>
                             <ecosystemmenu />
                         </v-col>
 
-                        <v-col class="myaccounttopmenu">
+                        <v-col>
                             <myaccounttopmenu />
-                        </v-col>
-
-                        <v-col class="shoppingCart">
-                            <cart />
                         </v-col>
                     </div>
                 </v-col>
@@ -53,12 +45,8 @@
         useTheme
     } from 'vuetify'
     import logo from '../blocks/logo.vue'
-    import LayoutNotifications from './topmenu/LayoutNotifications.vue'
     import ecosystemmenu from './topmenu/ecosystemmenu.vue'
     import Search from '#search/app/components/searchBar.vue'
-    import cart from '#commerce/app/components/menus/cart.vue'
-    //import LayoutNotifications from './Notifications.vue'
-    import mobilesearch from '#search/app/components/menus/mobilesearch.vue'
     import myaccounttopmenu from './topmenu/myaccounttopmenu.vue'
 
     defineProps({
@@ -71,7 +59,7 @@
     defineEmits(['toggleDrawer'])
 
     const drawer = ref(null);
-    const placeholder = 'Search Starter Template'
+    const placeholder = 'Search Your Account and Settings'
     const theme = useTheme()
     const themeName = computed(() => theme.global.name.value)
     const isDark = computed(() => theme.global.current.value.dark)

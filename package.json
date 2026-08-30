@@ -1,22 +1,22 @@
 {
-   "name": "starter-template",
+   "name": "control-center",
    "type": "module",
    "version": "0.0.5",
-   "description": "Official M Framework starter template.",
-   "author": "M Framework Labs (https://framework.meeovi.com)",
-   "homepage": "https://framework.meeovi.com",
+   "description": "The Meeovi Control Center is the all in one settings for your Meeovi services. Manage passwords, your addresses, contacts, contact information, and more from one place.",
+   "author": "M Framework Labs (https://accounts.meeovi.com)",
+   "homepage": "https://accounts.meeovi.com",
    "repository": {
       "type": "git",
-      "url": "git+https://github.com/Meeovi/Meeovi-Starter-Template"
+      "url": "git+https://github.com/Meeovi/Meeovi-Control-Center"
    },
    "bugs": {
-      "url": "https://github.com/Meeovi/Meeovi-Starter-Template/issues"
+      "url": "https://github.com/Meeovi/Meeovi-Control-Center/issues"
    },
    "license": "MIT",
    "private": true,
    "scripts": {
       "starter-commit": "git add . && git commit -m \"ready for update\"",
-      "starter-update": "git pull \"https://github.com/Meeovi/Meeovi-Starter-Template\"",
+      "starter-update": "git pull \"https://github.com/Meeovi/Meeovi-Control-Center\"",
       "dev": "nuxt dev --host 0.0.0.0",
       "dev-sw": "SW=true nuxi dev",
       "build": "nuxt build",
